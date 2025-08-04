@@ -86,7 +86,7 @@ async function displayAlbum() {
     for (let index = 0; index < array.length; index++) {
         const e = array[index];
 
-        if (e.href.includes("/songs")) {
+        if (e.href.includes("/songs/")) {
             
             // ✅ Fixed folder extraction
             let parts = e.href.split("/");
@@ -120,8 +120,8 @@ async function displayAlbum() {
 ``
 async function main() {
     //Get the list of all songs
-    await getSongs("/songs/june")
-    playMusic(songs[0], true)
+    await getSongs("june")
+    playMusic(songs[2], true)
 
     //Display all the albums on the pages
     displayAlbum();
